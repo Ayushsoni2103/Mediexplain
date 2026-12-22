@@ -1,0 +1,8 @@
+# Already installed in .venv (keep these versions)
+PyMuPDF==1.28.2
+paddlepaddle==3.2.0
+paddleocr==3.7.0
+setuptools
+
+# New for Task 3: the small HTTP API
+Flask>=3.0

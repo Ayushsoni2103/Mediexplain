@@ -1,0 +1,147 @@
+/* Authentication page - matches MediExplain white/blue/grey style */
+
+.auth-page {
+  display: flex;
+  justify-content: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 28px 24px;
+}
+
+.auth-title {
+  margin: 0 0 6px;
+  font-size: 22px;
+  color: #1a2942;
+}
+
+.auth-subtitle {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: #5b6b82;
+}
+
+.auth-tabs {
+  display: flex;
+  background-color: #f1f4f9;
+  border-radius: 8px;
+  padding: 4px;
+  margin-bottom: 20px;
+}
+
+.auth-tab {
+  flex: 1;
+  padding: 9px 0;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #5b6b82;
+  cursor: pointer;
+}
+
+.auth-tab.active {
+  background-color: #ffffff;
+  color: #1d4ed8;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.auth-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #223046;
+}
+
+.auth-input {
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #c3d0e2;
+  border-radius: 6px;
+  color: #223046;
+  font-family: inherit;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: #1d4ed8;
+}
+
+.auth-input.has-error {
+  border-color: #d9534f;
+}
+
+.auth-error {
+  font-size: 13px;
+  color: #a4242f;
+}
+
+.auth-submit {
+  margin-top: 4px;
+  padding: 11px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #1d4ed8;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.auth-submit:hover {
+  background-color: #1740b6;
+}
+
+.auth-switch {
+  margin: 4px 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: #5b6b82;
+}
+
+.auth-link {
+  border: none;
+  background: none;
+  padding: 0;
+  font-size: 14px;
+  color: #1d4ed8;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+.auth-success {
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  font-size: 14px;
+  background-color: #eaf7ee;
+  color: #1c6b34;
+  border: 1px solid #badbc5;
+  border-radius: 6px;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 22px 16px;
+  }
+}
